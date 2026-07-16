@@ -77,4 +77,8 @@ landing/index.html      独立宣传网页
 
 ## 许可证
 
-WorkForest 以 [MIT License](LICENSE) 开源。
+WorkForest 自 v0.1.1 起以 [GNU General Public License v3.0](LICENSE) 开源，对应 SPDX 标识 `GPL-3.0-only`。
+
+GPLv3 允许商业使用；如果分发本软件或其衍生版本，必须按照 GPLv3 提供对应源码并保留相同许可。v0.1.0 仍适用其发布时的 MIT License。
+
+第三方组件继续适用各自的许可证，完整依赖清单见 [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md)。
