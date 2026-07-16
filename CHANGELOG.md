@@ -6,6 +6,17 @@ The entries are ordered from newest to oldest.
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-07-16
+
+### Changed
+
+- Relicensed WorkForest releases from v0.1.1 onward under GNU GPL v3 only (`GPL-3.0-only`).
+- Updated repository metadata and the product landing page to state the current GPLv3 license and published-source status.
+- Added a lockfile-derived inventory of JavaScript and Rust dependency licenses.
+- Kept v0.1.0 under the MIT License that accompanied that release.
+
+## [0.1.0] - 2026-07-16
+
 ### Added
 
 - Custom titles, colors, and ordering for the six stable task label types, including a dedicated settings modal and reset-to-default flow.

@@ -1,9 +1,9 @@
 {
   "name": "workforest",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A local-first recursive task tree for Windows",
-  "license": "MIT",
+  "license": "GPL-3.0-only",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/sigerson925/workforest.git"
