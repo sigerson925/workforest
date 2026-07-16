@@ -1,0 +1,20 @@
+{
+  "queueWindowWidth": 500,
+  "defaultTreeWindowWidth": 960,
+  "minTreeWindowWidth": 840,
+  "detailDrawerWidth": 400,
+  "eventsDrawerWidth": 360,
+  "worktreesDrawerWidth": 320,
+  "islandWidth": 240,
+  "islandHeight": 72,
+  "islandCollapsedWidth": 24,
+  "islandCollapsedVisibleWidth": 12,
+  "islandCollapsedHeight": 96,
+  "islandPreviewWidth": 244,
+  "islandPreviewHeight": 96,
+  "defaultExpandedHeight": 760,
+  "minExpandedHeight": 520,
+  "windowWidthMargin": 24,
+  "windowHeightMargin": 48,
+  "snapThreshold": 24
+}

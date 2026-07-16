@@ -1,0 +1,75 @@
+# Dependencies
+node_modules/
+
+# Build and test outputs
+dist/
+coverage/
+test-results/
+playwright-report/
+dogfood-output/
+*.tsbuildinfo
+node_modules/.tmp/
+
+# Tauri / Rust generated output
+src-tauri/target/
+src-tauri/gen/
+
+# Local environment
+.env
+.env.*
+!.env.example
+.npmrc
+.cargo/credentials
+.cargo/credentials.toml
+*.p12
+*.pfx
+*.pem
+*.key
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Local agent/tool state
+.agents/
+.claude/
+.codex/
+.superpowers/
+artifacts/
+openspec/
+
+# Internal planning and redundant design exports
+/docs/
+/AGENTS.md
+/CLAUDE.md
+/TDD.md
+/UI Design.md
+/Data Model & API Design.md
+/workforest_icon_package/
+/workforest_toolbar_icons/
+
+# Root-level prototypes and exported references.
+# Keep the actual Vite entrypoint.
+/*.html
+!/index.html
+
+# Local archives
+/*.zip
+/*.7z
+/*.rar
+
+# Release binaries belong in GitHub Releases, not the source repository
+*.exe
+*.msi
+*.msix
