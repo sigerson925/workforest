@@ -6,6 +6,10 @@ The entries are ordered from newest to oldest.
 
 ## [Unreleased]
 
+### Added
+
+- GitHub Pages deployment for the standalone product landing page in `landing/`.
+
 ## [0.1.1] - 2026-07-16
 
 ### Changed
